@@ -4,24 +4,72 @@
     "minSupportedVersion":  "4.0.2",
     "forceUpdate":  true,
     "playStoreUrl":  "",
-    "publishedAtUtc":  "2026-12-07T07:55:38Z",
+    "publishedAtUtc":  "2026-12-07T09:02:27Z",
     "changelog":  {
                       "ar":  [
                                  {
-                                     "title":  "تحسينات وإصلاحات مهمة",
-                                     "body":  "يتضمن هذا التحديث إصلاحات أمنية وتحسينات في الأداء واستقرار التطبيق."
+                                     "type":  "feature",
+                                     "title":  "نظام التحديث التلقائي المباشر",
+                                     "body":  "تحميل التحديثات في الخلفية عبر مدير تنزيل النظام مع استئناف تلقائي عند انقطاع الشبكة والتحقق الأمني من سلامة الملف (SHA-256) قبل التثبيت."
+                                 },
+                                 {
+                                     "type":  "fix",
+                                     "title":  "إصلاح حساب إجمالي الديون",
+                                     "body":  "اعتماد الرصيد الفعلي القادم من النظام بدقة، وعرض 0 د.ع فور تصفير الحساب دون احتساب التجديدات المسددة سابقاً."
+                                 },
+                                 {
+                                     "type":  "fix",
+                                     "title":  "توحيد مدة انتهاء الصلاحية",
+                                     "body":  "تطابق مدة انتهاء الاشتراك وحالة الحساب بين الصفحة الرئيسية وبطاقة المشترك في الملف الشخصي."
+                                 },
+                                 {
+                                     "type":  "improvement",
+                                     "title":  "تحسينات الاستقرار والأداء",
+                                     "body":  "إضافة فحص يدوي للتحديثات من سطر الإصدار في الإعدادات وتنظيف ملفات التحديث المؤقتة تلقائياً لتوفير مساحة الجهاز."
                                  }
                              ],
                       "en":  [
                                  {
-                                     "title":  "Important Improvements \u0026 Fixes",
-                                     "body":  "This update includes security fixes and general performance and stability improvements."
+                                     "type":  "feature",
+                                     "title":  "Direct Background Auto-Update",
+                                     "body":  "Downloads updates in the background using Android DownloadManager with automatic network resume and SHA-256 integrity verification before installation."
+                                 },
+                                 {
+                                     "type":  "fix",
+                                     "title":  "Accurate Total Debt Calculation",
+                                     "body":  "Displays the exact server balance including 0 IQD when an account is settled instead of summing historical paid renewals."
+                                 },
+                                 {
+                                     "type":  "fix",
+                                     "title":  "Consistent Expiry Duration",
+                                     "body":  "Unified subscription status and expiration duration between the Home screen and the Profile subscriber card."
+                                 },
+                                 {
+                                     "type":  "improvement",
+                                     "title":  "Stability \u0026 Storage Cleanup",
+                                     "body":  "Added manual update check from the Settings version footer and automatic cleanup of old update packages after upgrading."
                                  }
                              ],
                       "ku":  [
                                  {
-                                     "title":  "باشترکردن و چاکسازی گرنگ",
-                                     "body":  "ئەم نوێکردنەوەیە چاکسازی ئەمنی و باشترکردنی خێرایی و جێگیری ئەپ لەخۆدەگرێت."
+                                     "type":  "feature",
+                                     "title":  "سیستەمی نوێکردنەوەی خۆکار",
+                                     "body":  "دابەزاندنی نوێکردنەوەکان لە پاشبنەمادا بە بەردەوامبوونی خۆکار لە کاتی پچڕانی ئینتەرنێت و پشکنینی سەلامەتی فایل (SHA-256) پێش دامەزراندن."
+                                 },
+                                 {
+                                     "type":  "fix",
+                                     "title":  "چاککردنی هەژمارکردنی کۆی قەرز",
+                                     "body":  "پیشاندانی بڕی قەرزی ڕاستەقینە لە سیستەمەوە و پیشاندانی 0 د.ع کاتێک هەژمارەکە سفر کراوەتەوە."
+                                 },
+                                 {
+                                     "type":  "fix",
+                                     "title":  "یەکخستنی ماوەی بەسەرچوون",
+                                     "body":  "هاوتاکردنی دۆخی بەشداری و ماوەی بەسەرچوون لە نێوان پەڕەی سەرەکی و کارتی بەشداربوو لە پڕۆفایلدا."
+                                 },
+                                 {
+                                     "type":  "improvement",
+                                     "title":  "باشترکردنی خێرایی و پاککردنەوە",
+                                     "body":  "زیادکردنی پشکنینی دەستی بۆ نوێکردنەوە لە ڕێکخستنەکان و سڕینەوەی خۆکاری فایلە کاتییەکانی نوێکردنەوە."
                                  }
                              ]
                   },
