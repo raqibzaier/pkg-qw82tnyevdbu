@@ -1,93 +1,78 @@
 {
-    "latestVersion":  "4.0.2",
-    "latestBuildNumber":  14,
-    "minSupportedVersion":  "4.0.2",
+    "latestVersion":  "4.0.3",
+    "latestBuildNumber":  15,
+    "minSupportedVersion":  "4.0.3",
     "forceUpdate":  true,
     "playStoreUrl":  "",
-    "publishedAtUtc":  "2026-12-07T09:02:27Z",
+    "publishedAtUtc":  "2026-12-07T11:47:42Z",
     "changelog":  {
                       "ar":  [
                                  {
                                      "type":  "feature",
-                                     "title":  "نظام التحديث التلقائي المباشر",
-                                     "body":  "تحميل التحديثات في الخلفية عبر مدير تنزيل النظام مع استئناف تلقائي عند انقطاع الشبكة والتحقق الأمني من سلامة الملف (SHA-256) قبل التثبيت."
+                                     "title":  "مزامنة حية وتلقائية لبيانات الاشتراك",
+                                     "body":  "تحديث تلقائي للديون وتاريخ الانتهاء والفيديوهات والأجهزة عند فتح التطبيق وعند وصول إشعارات التجديد أو التسديد، مع دعم السحب للأسفل للتحديث اليدوي في الصفحة الرئيسية."
                                  },
                                  {
-                                     "type":  "fix",
-                                     "title":  "إصلاح حساب إجمالي الديون",
-                                     "body":  "اعتماد الرصيد الفعلي القادم من النظام بدقة، وعرض 0 د.ع فور تصفير الحساب دون احتساب التجديدات المسددة سابقاً."
-                                 },
-                                 {
-                                     "type":  "fix",
-                                     "title":  "توحيد مدة انتهاء الصلاحية",
-                                     "body":  "تطابق مدة انتهاء الاشتراك وحالة الحساب بين الصفحة الرئيسية وبطاقة المشترك في الملف الشخصي."
+                                     "type":  "security",
+                                     "title":  "تشفير عتادي وحماية متقدمة للجلسة",
+                                     "body":  "تأمين جلسة المشترك بمفتاح عتادي داخل شريحة الأمان (Android Keystore AES-256-GCM) مع تعطيل النسخ الاحتياطي الخارجي وحجب السجلات في النسخة النهائية."
                                  },
                                  {
                                      "type":  "improvement",
-                                     "title":  "تحسينات الاستقرار والأداء",
-                                     "body":  "إضافة فحص يدوي للتحديثات من سطر الإصدار في الإعدادات وتنظيف ملفات التحديث المؤقتة تلقائياً لتوفير مساحة الجهاز."
+                                     "title":  "عرض مصنّف لملاحظات التحديث",
+                                     "body":  "إضافة شارات توضيحية ملونة لتمييز الميزات الجديدة والإصلاحات والتحديثات الأمنية داخل شاشة التحديث."
                                  }
                              ],
                       "en":  [
                                  {
                                      "type":  "feature",
-                                     "title":  "Direct Background Auto-Update",
-                                     "body":  "Downloads updates in the background using Android DownloadManager with automatic network resume and SHA-256 integrity verification before installation."
+                                     "title":  "Automatic Live Account Sync \u0026 Pull-to-Refresh",
+                                     "body":  "Automatically refreshes debts, subscription expiry, videos, sliders, and device info on launch, on resume, and when renewal/payment notifications arrive, plus pull-to-refresh on the Home screen."
                                  },
                                  {
-                                     "type":  "fix",
-                                     "title":  "Accurate Total Debt Calculation",
-                                     "body":  "Displays the exact server balance including 0 IQD when an account is settled instead of summing historical paid renewals."
-                                 },
-                                 {
-                                     "type":  "fix",
-                                     "title":  "Consistent Expiry Duration",
-                                     "body":  "Unified subscription status and expiration duration between the Home screen and the Profile subscriber card."
+                                     "type":  "security",
+                                     "title":  "Hardware-Backed Session Vault \u0026 Privacy Hardening",
+                                     "body":  "Protects subscriber sessions using per-device Android Keystore AES-256-GCM encryption, disables external app backups in release builds, and silences production diagnostic logs."
                                  },
                                  {
                                      "type":  "improvement",
-                                     "title":  "Stability \u0026 Storage Cleanup",
-                                     "body":  "Added manual update check from the Settings version footer and automatic cleanup of old update packages after upgrading."
+                                     "title":  "Categorized Release Notes Badges",
+                                     "body":  "Displays clear color-coded badges for New Features, Fixes, Security Updates, and Improvements on the update screen."
                                  }
                              ],
                       "ku":  [
                                  {
                                      "type":  "feature",
-                                     "title":  "سیستەمی نوێکردنەوەی خۆکار",
-                                     "body":  "دابەزاندنی نوێکردنەوەکان لە پاشبنەمادا بە بەردەوامبوونی خۆکار لە کاتی پچڕانی ئینتەرنێت و پشکنینی سەلامەتی فایل (SHA-256) پێش دامەزراندن."
+                                     "title":  "هاوکاتکردنی خۆکار و زیندووی زانیارییەکانی بەشداری",
+                                     "body":  "نوێکردنەوەی خۆکاری قەرزەکان و بەرواری بەسەرچوون و ڤیدیۆ و ئامێرەکان لە کاتی کردنەوەی ئەپ و گەیشتنی ئاگادارکردنەوەکان، لەگەڵ ڕاکێشان بۆ خوارەوە بۆ نوێکردنەوە لە پەڕەی سەرەکی."
                                  },
                                  {
-                                     "type":  "fix",
-                                     "title":  "چاککردنی هەژمارکردنی کۆی قەرز",
-                                     "body":  "پیشاندانی بڕی قەرزی ڕاستەقینە لە سیستەمەوە و پیشاندانی 0 د.ع کاتێک هەژمارەکە سفر کراوەتەوە."
-                                 },
-                                 {
-                                     "type":  "fix",
-                                     "title":  "یەکخستنی ماوەی بەسەرچوون",
-                                     "body":  "هاوتاکردنی دۆخی بەشداری و ماوەی بەسەرچوون لە نێوان پەڕەی سەرەکی و کارتی بەشداربوو لە پڕۆفایلدا."
+                                     "type":  "security",
+                                     "title":  "پاراستنی پێشکەوتووی دانیشتن و نهێنییەکان",
+                                     "body":  "پاراستنی دانیشتنی بەشداربوو بە کۆدکردنی ڕەقەواڵەیی (Android Keystore AES-256-GCM) و داخستنی پاشەکەوتی دەرەکی و بێدەنگکردنی تۆمارەکان لە وەشانی کۆتاییدا."
                                  },
                                  {
                                      "type":  "improvement",
-                                     "title":  "باشترکردنی خێرایی و پاککردنەوە",
-                                     "body":  "زیادکردنی پشکنینی دەستی بۆ نوێکردنەوە لە ڕێکخستنەکان و سڕینەوەی خۆکاری فایلە کاتییەکانی نوێکردنەوە."
+                                     "title":  "نیشانەی پۆلێنکراو بۆ تێبینییەکانی نوێکردنەوە",
+                                     "body":  "زیادکردنی نیشانەی ڕەنگاوڕەنگ بۆ جیاکردنەوەی تایبەتمەندییە نوێیەکان، چاکسازییەکان و نوێکردنەوە ئەمنییەکان."
                                  }
                              ]
                   },
     "apks":  {
                  "arm64-v8a":  {
-                                   "url":  "https://github.com/raqibzaier/pkg-qw82tnyevdbu/releases/download/v4.0.2/pkg-arm64-v8a-v4.0.2.apk",
-                                   "sha256":  "9520f7cc2cff8e03405a27168cb5c7ead43a499b7a9f3a4084c3e14bf9caa2bb",
-                                   "sizeBytes":  61270874
+                                   "url":  "https://github.com/raqibzaier/pkg-qw82tnyevdbu/releases/download/v4.0.3/pkg-arm64-v8a-v4.0.3.apk",
+                                   "sha256":  "9dc0e0d434e1c7b388679da9b2bdfc7daf458180e9119cb2dfbcb2d791c1059b",
+                                   "sizeBytes":  61270902
                                },
                  "armeabi-v7a":  {
-                                     "url":  "https://github.com/raqibzaier/pkg-qw82tnyevdbu/releases/download/v4.0.2/pkg-armeabi-v7a-v4.0.2.apk",
-                                     "sha256":  "be54e1219e572bbfbb043a36cf6ce6ed78d78f2ea79e62824c791282af80ac5a",
-                                     "sizeBytes":  58320328
+                                     "url":  "https://github.com/raqibzaier/pkg-qw82tnyevdbu/releases/download/v4.0.3/pkg-armeabi-v7a-v4.0.3.apk",
+                                     "sha256":  "ef42504e72123917b473a159c2f32c543c1bcf840ebc0099ce4feae029330b3e",
+                                     "sizeBytes":  58320356
                                  },
                  "x86_64":  {
-                                "url":  "https://github.com/raqibzaier/pkg-qw82tnyevdbu/releases/download/v4.0.2/pkg-x86_64-v4.0.2.apk",
-                                "sha256":  "dbaa72ee33143760343f2985013da3f030c1225e7c0b0ca5e05c58f6e61a67c5",
-                                "sizeBytes":  63466331
+                                "url":  "https://github.com/raqibzaier/pkg-qw82tnyevdbu/releases/download/v4.0.3/pkg-x86_64-v4.0.3.apk",
+                                "sha256":  "9ae9be2f460dfeb944d623f80418be34e11070e08268f06e00407e3c8b2a1e2c",
+                                "sizeBytes":  63466359
                             }
              }
 }
