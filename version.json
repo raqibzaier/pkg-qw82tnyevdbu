@@ -1,28 +1,45 @@
 {
-  "latestVersion": "4.0.1",
-  "latestBuildNumber": 13,
-  "minSupportedVersion": "4.0.1",
-  "forceUpdate": true,
-  "playStoreUrl": "",
-  "changelog": {
-    "ar": [
-      {
-        "title": "الإصدار الأساسي 4.0.1",
-        "body": "الإصدار الحالي مستقر ومحدّث."
-      }
-    ],
-    "en": [
-      {
-        "title": "Baseline Release 4.0.1",
-        "body": "Current release is stable and up to date."
-      }
-    ],
-    "ku": [
-      {
-        "title": "وەشانی بنەڕەتی 4.0.1",
-        "body": "وەشانی ئێستا جێگیرە و نوێکراوەتەوە."
-      }
-    ]
-  },
-  "apks": {}
+    "latestVersion":  "4.0.2",
+    "latestBuildNumber":  14,
+    "minSupportedVersion":  "4.0.2",
+    "forceUpdate":  true,
+    "playStoreUrl":  "",
+    "publishedAtUtc":  "2026-12-07T07:55:38Z",
+    "changelog":  {
+                      "ar":  [
+                                 {
+                                     "title":  "تحسينات وإصلاحات مهمة",
+                                     "body":  "يتضمن هذا التحديث إصلاحات أمنية وتحسينات في الأداء واستقرار التطبيق."
+                                 }
+                             ],
+                      "en":  [
+                                 {
+                                     "title":  "Important Improvements \u0026 Fixes",
+                                     "body":  "This update includes security fixes and general performance and stability improvements."
+                                 }
+                             ],
+                      "ku":  [
+                                 {
+                                     "title":  "باشترکردن و چاکسازی گرنگ",
+                                     "body":  "ئەم نوێکردنەوەیە چاکسازی ئەمنی و باشترکردنی خێرایی و جێگیری ئەپ لەخۆدەگرێت."
+                                 }
+                             ]
+                  },
+    "apks":  {
+                 "arm64-v8a":  {
+                                   "url":  "https://github.com/raqibzaier/pkg-qw82tnyevdbu/releases/download/v4.0.2/pkg-arm64-v8a-v4.0.2.apk",
+                                   "sha256":  "9520f7cc2cff8e03405a27168cb5c7ead43a499b7a9f3a4084c3e14bf9caa2bb",
+                                   "sizeBytes":  61270874
+                               },
+                 "armeabi-v7a":  {
+                                     "url":  "https://github.com/raqibzaier/pkg-qw82tnyevdbu/releases/download/v4.0.2/pkg-armeabi-v7a-v4.0.2.apk",
+                                     "sha256":  "be54e1219e572bbfbb043a36cf6ce6ed78d78f2ea79e62824c791282af80ac5a",
+                                     "sizeBytes":  58320328
+                                 },
+                 "x86_64":  {
+                                "url":  "https://github.com/raqibzaier/pkg-qw82tnyevdbu/releases/download/v4.0.2/pkg-x86_64-v4.0.2.apk",
+                                "sha256":  "dbaa72ee33143760343f2985013da3f030c1225e7c0b0ca5e05c58f6e61a67c5",
+                                "sizeBytes":  63466331
+                            }
+             }
 }
