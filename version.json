@@ -1,0 +1,28 @@
+{
+  "latestVersion": "4.0.1",
+  "latestBuildNumber": 13,
+  "minSupportedVersion": "4.0.1",
+  "forceUpdate": true,
+  "playStoreUrl": "",
+  "changelog": {
+    "ar": [
+      {
+        "title": "الإصدار الأساسي 4.0.1",
+        "body": "الإصدار الحالي مستقر ومحدّث."
+      }
+    ],
+    "en": [
+      {
+        "title": "Baseline Release 4.0.1",
+        "body": "Current release is stable and up to date."
+      }
+    ],
+    "ku": [
+      {
+        "title": "وەشانی بنەڕەتی 4.0.1",
+        "body": "وەشانی ئێستا جێگیرە و نوێکراوەتەوە."
+      }
+    ]
+  },
+  "apks": {}
+}
